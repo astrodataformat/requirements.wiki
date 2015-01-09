@@ -1,5 +1,6 @@
-@brian
+# Representation of Information 
 
-Representation of Astronomical Data
+[brian](https://github.com/brianthomas)
 
-The format shall be capable of representing various desired astronomical data
+The format shall be capable of representing various desired astronomical 
+and important related information.
