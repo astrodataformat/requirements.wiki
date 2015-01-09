@@ -1,12 +1,12 @@
-# Representation of Information 
+## Representation of Information 
 
 [brian](https://github.com/brianthomas)
 
-# Use case
+### Related Use case(s) 
 
-https://github.com/astrodataformat/usecases/wiki/Use-Case-1
+[Use Case 1](https://github.com/astrodataformat/usecases/wiki/Use-Case-1)
 
-# Description 
+### Description 
 
 The format shall be capable of representing various desired astronomical 
 and important related information.
