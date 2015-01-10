@@ -29,4 +29,15 @@ A database format I/O adapter shall be capable of creating appropriate schema to
 
 The format shall support I/O adapters which split instance information between 2 or more file instances.
 
+### Requirement 3.4
+
+The format shall be capable of pulling and using the appropriate adapter from an adapter repository based on a unique URI which identifies the needed adapter.
+
+### Requirement 3.4.1
+
+The format shall support a local I/O adapter cache.
+
+### Requirement 3.4.2
+
+The format shall support pulling and updating I/O adapters from an identified online repository.
 
