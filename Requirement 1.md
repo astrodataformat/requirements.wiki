@@ -9,4 +9,21 @@
 ### Description 
 
 The format shall be capable of representing various desired astronomical 
-and related information.
+and related information. Several sub-requirements below define a minimum (but not
+limiting) set of information which the format must be capable of representing.
+
+### Sub-requirements
+
+### Requirement 1.1 - Representation of multi-dimensional images
+
+The format shall be capable of representing multi-dimensional images. {further definition of what
+is meant by "multi-dimensional image" needed here; possibly data cubes}
+
+### Requirement 1.2 - Representation of tabular data
+
+The format shall be capable of representing tabular data {sub-set of data cube?}
+
+### Requirement 1.3 - Representation of spectral data
+
+The format shall be capable of representing spectral data {definition of what "spectral data" means
+should go here}
