@@ -1,7 +1,5 @@
 ## Supported storage of instances
 
-[brian](https://github.com/brianthomas)
-
 ### Related Use case(s) 
 
 - [Use Case 2](https://github.com/astrodataformat/usecases/wiki/Use-Case-2)
