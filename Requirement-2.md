@@ -1,4 +1,4 @@
-## Supported storage of instances
+## Storage of instances
 
 ### Related Use case(s) 
 
@@ -7,7 +7,7 @@
 
 ### Description 
 
-Instances of the format shall be storable forms outlined in sub-requirements below.
+In memory instances of the format shall be storable outside of memory.
 
 ### Sub-requirements
 
@@ -19,12 +19,7 @@ form.
 
 ### Requirement 2.2
 
-The format shall be storable as one or more file instances.
-
-### Requirement 2.3
-
-The format shall be storable in a database (e.g. convertable to a series of SQL statements)
-
+The format shall natively support storage as a file instance.
 
 
 
