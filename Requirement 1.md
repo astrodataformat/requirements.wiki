@@ -16,14 +16,14 @@ limiting) set of information which the format must be capable of representing.
 
 ### Requirement 1.1 - Representation of multi-dimensional images
 
-The format shall be capable of representing multi-dimensional images. {further definition of what
-is meant by "multi-dimensional image" needed here; possibly data cubes}
+The format shall be capable of representing multi-dimensional images. *{further definition of what
+is meant by "multi-dimensional image" needed here; possibly data cubes}*
 
 ### Requirement 1.2 - Representation of tabular data
 
-The format shall be capable of representing tabular data {sub-set of data cube?}
+The format shall be capable of representing tabular data. *{describe what is meant by "tabular data"; is this simply a sub-set of a data cube?}*
 
 ### Requirement 1.3 - Representation of spectral data
 
-The format shall be capable of representing spectral data {definition of what "spectral data" means
-should go here}
+The format shall be capable of representing spectral data. *{definition of what "spectral data" means
+should go here}*
