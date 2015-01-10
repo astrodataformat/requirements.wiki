@@ -4,8 +4,8 @@
 
 ### Related Use case(s) 
 
-[Use Case 2](https://github.com/astrodataformat/usecases/wiki/Use-Case-2)
-[Use Case 3](https://github.com/astrodataformat/usecases/wiki/Use-Case-3)
+- [Use Case 2](https://github.com/astrodataformat/usecases/wiki/Use-Case-2)
+- [Use Case 3](https://github.com/astrodataformat/usecases/wiki/Use-Case-3)
 
 ### Description 
 
