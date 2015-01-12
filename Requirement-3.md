@@ -9,6 +9,10 @@
 The format shall be capable of utilizing I/O adaptors so that one or more instances
 of the format may either flow into or out of various other software/representations.
 
+### Related to requirement
+
+[Requirement 4](https://github.com/astrodataformat/requirements/wiki/Requirement-4)
+
 ### Sub-requirements
 
 ### Requirement 3.1
