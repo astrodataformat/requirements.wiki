@@ -1,7 +1,7 @@
 Welcome to the requirements wiki!
 
 
-* [[Requirement 1]]: Representation of information 
+* [[Requirement 1]]: Representation of information **(Currently incomplete)**
 
 * [[Requirement 2]]: Supported storage forms
 
