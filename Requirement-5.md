@@ -6,7 +6,7 @@
 
 ### Description 
 
-Instances of the format shall contain metadata which promote machine understanding
+Instances of the format shall contain metadata which allow for machine understanding
 of their contents.
 
 ### Sub-requirements
