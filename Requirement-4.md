@@ -11,6 +11,10 @@ to read, write and/or understand the instance. Supporting metadata shall include
 needed software ("plugins") but also one or more repositories where the software may be obtained
 should it be absent on the executing platform.
 
+### Related to requirement
+
+[Requirement 3](https://github.com/astrodataformat/requirements/wiki/Requirement-3)
+
 ### Sub-requirements
 
 ### Requirement 4.1
