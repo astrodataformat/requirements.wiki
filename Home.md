@@ -6,3 +6,5 @@ Welcome to the requirements wiki!
 * [[Requirement 2]]: Supported storage forms
 
 * [[Requirement 3]]: Support for I/O adapters
+
+* [[Requirement 4]]: Support for plugin architecture
