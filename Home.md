@@ -10,3 +10,5 @@ Welcome to the requirements wiki!
 * [[Requirement 4]]: Support for plugin architecture
 
 * [[Requirement 5]]: Machine Understanding Metadata
+
+* [[Requirement 6]]: Support capture of FITS information
