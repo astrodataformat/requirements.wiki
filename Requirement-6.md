@@ -1,4 +1,4 @@
-## Support FITS data model
+## Support FITS information capture
 
 ### Related Use case(s) 
 
