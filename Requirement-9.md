@@ -1,7 +1,17 @@
-Users may need to store datasets using lossless compression of the data, like the Rice compression algorithm. Tools that are used to read/write the data will use standard libraries to automatically decompress/compress data during the loading process. It may be desirable to use various lossless or lossy compression coders for different types of data.
+## Support Rice (tile) compression
 
+### Related Use case(s) 
 
-### Related to requirements
+[Use Case 5](https://github.com/astrodataformat/usecases/wiki/Use-Case-5)
 
-[Requirement 5](https://github.com/astrodataformat/requirements/wiki/Requirement-5)
+[Use Case 7](https://github.com/astrodataformat/usecases/wiki/Use-Case-7)
+
+### Description 
+
+Image instances of the format shall be capable of being Rice (tile) compressed.
+
+### Related to requirement(s)
+
+[Requirement 6](https://github.com/astrodataformat/requirements/wiki/Requirement-6)
+
 [Requirement 8](https://github.com/astrodataformat/requirements/wiki/Requirement-8)
