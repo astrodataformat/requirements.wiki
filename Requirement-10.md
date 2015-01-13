@@ -1,1 +1,9 @@
-It is helpful to be able to read or write part of a dataset. One application would be to read part of a large dataset into memory or extending a dataset by appending new measurements to a chunked storage layout. This can be achieved in HDF5 using hyperslab selection elements.
+## Partial marshalling of data to memory 
+
+### Related Use case(s) 
+
+- [Use Case 10](https://github.com/astrodataformat/usecases/wiki/Use-Case-10)
+
+### Description 
+
+The format API shall provide a means to partially read an instance of the format. "partially read" means that an application can either read a specified part of a large dataset into memory.
