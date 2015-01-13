@@ -25,3 +25,8 @@ The format shall be capable of representing tabular data. *{describe what is mea
 
 The format shall be capable of representing spectral data. *{definition of what "spectral data" means
 should go here}*
+
+### Requirement 1.4 - Representation of datasets (collections)
+
+The format shall be capable of representing a collection (ordered set) of data products within
+a single instance.
