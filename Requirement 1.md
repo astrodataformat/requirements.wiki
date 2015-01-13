@@ -30,6 +30,16 @@ should go here}*
 
 ### Requirement 1.4 - Representation of datasets (collections)
 
-The format shall be capable of representing a collection (ordered set) of data products within
-a single instance. In addition to individual data product types (e.g. images, data cubes, spectra, tables,e tc) collections shall also be capable of holding (sub)-collections so that a hierarchy of data products
-may be constructed.
+The format shall be capable of representing a collection (ordered set) of data within
+a single instance. 
+
+### Requirement 1.4.1 - Representation of datasets of data products
+
+Format collections shall be capable of holding any admixture of  individual data product types 
+(e.g. images, data cubes, spectra, tables, etc) 
+
+### Requirement 1.4.2 - Representation of datasets with sub-collections
+
+Format collections shall also be capable of holding (sub)-collections so that a hierarchy of 
+data products may be constructed (any admixture of data product types and sub-collections 
+shall be allowed).
