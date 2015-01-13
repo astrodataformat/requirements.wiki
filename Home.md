@@ -12,3 +12,5 @@ Welcome to the requirements wiki!
 * [[Requirement 5]]: Machine Understanding Metadata
 
 * [[Requirement 6]]: Support capture of FITS data
+
+* [[Requirement 7]]: Support Tabular Column Math
