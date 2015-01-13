@@ -4,6 +4,8 @@
 
 [Use Case 1](https://github.com/astrodataformat/usecases/wiki/Use-Case-1)
 
+[Use Case 9](https://github.com/astrodataformat/usecases/wiki/Use-Case-9)
+
 ### Description 
 
 The format shall be capable of representing various desired astronomical 
@@ -29,4 +31,5 @@ should go here}*
 ### Requirement 1.4 - Representation of datasets (collections)
 
 The format shall be capable of representing a collection (ordered set) of data products within
-a single instance.
+a single instance. In addition to individual data product types (e.g. images, data cubes, spectra, tables,e tc) collections shall also be capable of holding (sub)-collections so that a hierarchy of data products
+may be constructed.
