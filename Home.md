@@ -20,3 +20,5 @@ Welcome to the requirements wiki!
 * [[Requirement 9]]: Support Rice (tile) compression
 
 * [[Requirement 10]]: Partial marshalling of data to memory
+
+* [[Requirement 11]]: Chunked storage layout
