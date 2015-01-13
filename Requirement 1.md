@@ -17,7 +17,8 @@ limiting) set of information which the format must be capable of representing.
 ### Requirement 1.1 - Representation of multi-dimensional images
 
 The format shall be capable of representing multi-dimensional images. *{further definition of what
-is meant by "multi-dimensional image" needed here; possibly data cubes}*
+is meant by "multi-dimensional image" needed here; possibly data cubes; furthermore, do we need to call
+out in sub-requirements of this one particular image types, for example "sky image"?}*
 
 ### Requirement 1.2 - Representation of tabular data
 
