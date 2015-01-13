@@ -35,11 +35,12 @@ a single instance.
 
 ### Requirement 1.4.1 - Representation of datasets of data products
 
-Format collections shall be capable of holding any admixture of  individual data product types 
-(e.g. images, data cubes, spectra, tables, etc) 
+Format collections shall be capable of holding any admixture of  individual 
+data product types (e.g. images, data cubes, spectra, tables, etc) 
 
 ### Requirement 1.4.2 - Representation of datasets with sub-collections
 
 Format collections shall also be capable of holding (sub)-collections so that a hierarchy of 
 data products may be constructed (any admixture of data product types and sub-collections 
-shall be allowed).
+shall be allowed). There shall be no limit to the number of nested levels within the collection 
+hierarchy.
