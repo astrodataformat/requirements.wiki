@@ -7,9 +7,9 @@
 ### Description 
 
 Instances of the format shall be capable of declaring any required software needed
-to read, write and/or understand the instance. Supporting metadata shall include not only 
-needed software ("plugins") but also one or more repositories where the software may be obtained
-should it be absent on the executing platform.
+to read, write and/or understand the instance. Supporting metadata shall include description
+of the needed software ("plugins") and shall also include description of one or more 
+repositories where the software may be obtained should it be absent on the executing platform.
 
 ### Related to requirement
 
