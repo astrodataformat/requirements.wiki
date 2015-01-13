@@ -13,4 +13,4 @@ Welcome to the requirements wiki!
 
 * [[Requirement 6]]: Support capture of FITS data
 
-* [[Requirement 7]]: Support Tabular Column Math
+* [[Requirement 7]]: Support Table Column Math
