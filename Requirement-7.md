@@ -1,4 +1,4 @@
-## Support Tabular Column Math
+## Support Table Column Math
 
 ### Related Use case(s) 
 
