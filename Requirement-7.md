@@ -11,7 +11,7 @@ column math operations in order to generate data in new columns.
 
 ### Related to requirement
 
-[Requirement 5](https://github.com/astrodataformat/requirements/wiki/Requirement-5)
+[Requirement 5](https://github.com/astrodataformat/requirements/wiki/Requirement-8)
 
 ### Sub-requirements
 
