@@ -16,3 +16,5 @@ Welcome to the requirements wiki!
 * [[Requirement 7]]: Support Table Column Math
 
 * [[Requirement 8]]: Support Image/Datacube transformations **(Currently incomplete)**
+
+* [[Requirement 9]]: Support Rice (tile) compression
