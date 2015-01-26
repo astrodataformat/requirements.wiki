@@ -15,3 +15,4 @@ Welcome to the requirements wiki. Below are our working list of possible require
 * [[Requirement 13]]: Documented Serialization
 * [[Requirement 14]]: Open Use Policy
 * [[Requirement 15]]: Namespace support
+* [[Requirement 16]]: Partial Parsing Support
