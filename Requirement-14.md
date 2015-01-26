@@ -1,4 +1,4 @@
-## Open Access Serialization
+## Open Use Policy
 
 ### Related Use case(s) 
 
@@ -6,19 +6,28 @@
 
 ### Description 
 
-All aspects of the serialization shall be open source licensed.
+All aspects of the format shall be (open source) licensed so that its use is never prevented 
+by any 3rd party.
 
 ### Sub-requirements
 
 ### Requirement 14.1 
 
-The open source license shall not prevent any party from utilizing the format either standalone or as part of a new standard. 
+The open source license shall not prevent any party from utilizing the format either standalone or as part of a new standard. The new standard may be licensed under a different license.
 
 ### Requirement 14.2
 
 The license shall not prevent any instance of the format from being copywrite protected by the creator.
 
-
 ### Requirement 14.3
 
-The official documentation of the format serialization and API shall be open source licensed.
+The official API of the format shall be open source licensed.
+
+### Requirement 14.4
+
+The official documentation of the format shall be open source licensed.
+
+### Requirement 14.5
+
+The format serialization shall be open source licensed.
+
