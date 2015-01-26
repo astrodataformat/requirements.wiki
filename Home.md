@@ -11,3 +11,4 @@ Welcome to the requirements wiki. Below are our working list of possible require
 * [[Requirement 9]]: Support Rice (tile) compression
 * [[Requirement 10]]: Partial marshalling of data to memory
 * [[Requirement 11]]: Chunked storage layout
+* [[Requirement 12]]: Parallel I/O support
