@@ -11,7 +11,7 @@ instance of the format with one or more namespaces.
 
 ### Related Requirements
 
-* [Requirment 16](https://github.com/astrodataformat/requirements/wiki/Requirement-16)
+* [Requirement 16](https://github.com/astrodataformat/requirements/wiki/Requirement-16)
 
 ### Sub-requirements
 
