@@ -3,6 +3,7 @@
 ### Related Use case(s) 
 
 * [Use Case 8](https://github.com/astrodataformat/usecases/wiki/Use-Case-8)
+* [Use Case 10](https://github.com/astrodataformat/usecases/wiki/Use-Case-10)
 
 ### Description 
 
