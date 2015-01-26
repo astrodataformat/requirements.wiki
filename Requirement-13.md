@@ -15,4 +15,5 @@ party may utilize the documentation to write a parser of any instance of the for
 
 ### Requirement 13.1
 
-All documentation shall be associated with a unique version of the serialization.
+Each release of the serialization shall be documentationed and shall be associated 
+with a unique version value.
