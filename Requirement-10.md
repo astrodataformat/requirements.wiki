@@ -10,4 +10,15 @@
 
 ### Description 
 
-The format API shall provide a means to partially read an instance of the format. "partially read" means that an application can either read a specified part of a large dataset into memory.
+The format API shall provide a means to partially read an instance of the format. 
+
+### Sub-requirements
+
+### Requirement 10.1 
+
+The API shall support reading only complete identified portions of the format by namespace.
+
+### Requirement 10.2
+
+The API shall support partially reading a specified part of a large array of values into memory.
+
