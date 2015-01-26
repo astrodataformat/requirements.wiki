@@ -1,4 +1,4 @@
-## Support for namespacing
+## Namespace Support
 
 ### Related Use case(s) 
 
