@@ -10,4 +10,4 @@ The serialization of an instance of the data format shall be written so that a p
 
 ### Related Requirements
 
-* [Requirment 15](https://github.com/astrodataformat/requirements/wiki/Requirement-15)
+* [Requirement 15](https://github.com/astrodataformat/requirements/wiki/Requirement-15)
