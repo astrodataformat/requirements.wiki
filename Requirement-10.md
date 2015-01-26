@@ -4,6 +4,10 @@
 
 - [Use Case 10](https://github.com/astrodataformat/usecases/wiki/Use-Case-10)
 
+### Related Requirements
+
+- [Requirement 12](https://github.com/astrodataformat/requirements/Requirement-12)
+
 ### Description 
 
 The format API shall provide a means to partially read an instance of the format. "partially read" means that an application can either read a specified part of a large dataset into memory.
