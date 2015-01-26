@@ -8,3 +8,9 @@
 
 The serialization and API shall support identifying discrete portions of an 
 instance of the format with one or more namespaces.
+
+### Sub-requirements
+
+### Requirement 15.1 
+
+The serialization of an instance of the data format shall support declaration of semantic content via namespace mechanism.
