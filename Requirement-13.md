@@ -1,0 +1,1 @@
+"All aspects of the serialization shall be documented and open source licensed"
