@@ -17,3 +17,4 @@ Welcome to the requirements wiki. Below are our working list of possible require
 * [[Requirement 15]]: Namespace support
 * [[Requirement 16]]: Partial Parsing Support
 * [[Requirement 17]]: Versioning
+* [[Requirement 18]]: Basic Serialization Access and Understanding
