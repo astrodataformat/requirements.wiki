@@ -6,7 +6,7 @@
 
 ### Related Requirements
 
-- [Requirement 12](https://github.com/astrodataformat/requirements/Requirement-12)
+- [Requirement 12](https://github.com/astrodataformat/requirements/wiki/Requirement-12)
 
 ### Description 
 
