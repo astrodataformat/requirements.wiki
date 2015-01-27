@@ -22,7 +22,7 @@ The license shall not prevent any instance of the format from being copywrite pr
 
 ### Requirement 14.3
 
-The official API of the format shall be open source licensed.
+Any official API of the format shall be open source licensed.
 
 ### Requirement 14.4
 
