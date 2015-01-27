@@ -34,5 +34,5 @@ The format serialization shall be open source licensed.
 
 ### Requirement 14.6
 
-Format data access shall not require use of any particular item of implementation code.
+Format data access shall not require use of any particular item of implementation code which is not open source.
 
