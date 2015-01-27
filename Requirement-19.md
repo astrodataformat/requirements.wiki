@@ -27,10 +27,12 @@ Integer, Float/Double, ...
 Arrays of numbers or strings shall be allowed.
 Multidimensional arrays, and vector arrays shall be allowed.
 
-### Requirement 19.5 - Collection Datatype Support
+### Requirement 19.5 - Collection/Container/Group Datatype Support
 
-Sequences (ordered Lists), Sets, Collections (unordered Lists)
+Sequences (ordered Lists), Sets, Collections/Groups (unordered Lists)
 
+### Requirement 19.6 - Object Datatype Support
 
-
+The format shall support representing information as an instance of an object class. An example of 
+this are statistical errors.
 
